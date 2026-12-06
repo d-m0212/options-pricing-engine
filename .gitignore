@@ -1,0 +1,14 @@
+# Keep the detailed learning notes on this computer.
+lessons/
+
+# Local environments, caches, and generated data.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+
+# Editor and operating-system files.
+.vscode/
+.DS_Store
+Thumbs.db
