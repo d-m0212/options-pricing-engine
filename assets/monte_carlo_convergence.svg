@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445">
+<rect width="960" height="445" fill="#ffffff"/>
+<text x="480" y="29" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#17253d">Monte Carlo convergence to Black-Scholes</text>
+<text x="480" y="49" text-anchor="middle" font-family="Arial" font-size="12" fill="#516178">Dots: simulated prices | Bars: approximate 95% intervals | Dashed: analytical price</text>
+<text x="254.5" y="77" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#087e8b">Call price ($ per unit)</text>
+<line x1="82" y1="345.0" x2="427" y2="345.0" stroke="#e6ebf1"/>
+<text x="74" y="349.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="82" y1="280.0" x2="427" y2="280.0" stroke="#e6ebf1"/>
+<text x="74" y="284.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="82" y1="215.0" x2="427" y2="215.0" stroke="#e6ebf1"/>
+<text x="74" y="219.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="82" y1="150.0" x2="427" y2="150.0" stroke="#e6ebf1"/>
+<text x="74" y="154.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="82" y1="85.0" x2="427" y2="85.0" stroke="#e6ebf1"/>
+<text x="74" y="89.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="82" y1="85" x2="82" y2="345" stroke="#67758b"/>
+<line x1="82" y1="345" x2="427" y2="345" stroke="#67758b"/>
+<line x1="82" y1="210.0" x2="427" y2="210.0" stroke="#25334a" stroke-width="2" stroke-dasharray="6,4"/>
+<polyline points="82.0,215.0 202.6,215.4 306.4,215.1 427.0,203.7" fill="none" stroke="#087e8b" stroke-width="2"/>
+<line x1="82.0" y1="110.2" x2="82.0" y2="319.8" stroke="#087e8b" stroke-width="2"/>
+<line x1="77.0" y1="110.2" x2="87.0" y2="110.2" stroke="#087e8b" stroke-width="2"/>
+<line x1="77.0" y1="319.8" x2="87.0" y2="319.8" stroke="#087e8b" stroke-width="2"/>
+<circle cx="82.0" cy="215.0" r="4" fill="#087e8b"/>
+<text x="82.0" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">1,000</text>
+<line x1="202.6" y1="169.5" x2="202.6" y2="261.3" stroke="#087e8b" stroke-width="2"/>
+<line x1="197.6" y1="169.5" x2="207.6" y2="169.5" stroke="#087e8b" stroke-width="2"/>
+<line x1="197.6" y1="261.3" x2="207.6" y2="261.3" stroke="#087e8b" stroke-width="2"/>
+<circle cx="202.6" cy="215.4" r="4" fill="#087e8b"/>
+<text x="202.6" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">5,000</text>
+<line x1="306.4" y1="192.6" x2="306.4" y2="237.6" stroke="#087e8b" stroke-width="2"/>
+<line x1="301.4" y1="192.6" x2="311.4" y2="192.6" stroke="#087e8b" stroke-width="2"/>
+<line x1="301.4" y1="237.6" x2="311.4" y2="237.6" stroke="#087e8b" stroke-width="2"/>
+<circle cx="306.4" cy="215.1" r="4" fill="#087e8b"/>
+<text x="306.4" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">20,000</text>
+<line x1="427.0" y1="193.5" x2="427.0" y2="213.9" stroke="#087e8b" stroke-width="2"/>
+<line x1="422.0" y1="193.5" x2="432.0" y2="193.5" stroke="#087e8b" stroke-width="2"/>
+<line x1="422.0" y1="213.9" x2="432.0" y2="213.9" stroke="#087e8b" stroke-width="2"/>
+<circle cx="427.0" cy="203.7" r="4" fill="#087e8b"/>
+<text x="427.0" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">100,000</text>
+<text x="254.5" y="388" text-anchor="middle" font-family="Arial" font-size="12" fill="#34435a">Simulated outcomes (log scale)</text>
+<text x="724.5" y="77" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#ad4e00">Put price ($ per unit)</text>
+<line x1="552" y1="345.0" x2="897" y2="345.0" stroke="#e6ebf1"/>
+<text x="544" y="349.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="552" y1="280.0" x2="897" y2="280.0" stroke="#e6ebf1"/>
+<text x="544" y="284.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="552" y1="215.0" x2="897" y2="215.0" stroke="#e6ebf1"/>
+<text x="544" y="219.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="552" y1="150.0" x2="897" y2="150.0" stroke="#e6ebf1"/>
+<text x="544" y="154.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="552" y1="85.0" x2="897" y2="85.0" stroke="#e6ebf1"/>
+<text x="544" y="89.0" text-anchor="end" font-family="Arial" font-size="11" fill="#516178">{value:.2f}</text>
+<line x1="552" y1="85" x2="552" y2="345" stroke="#67758b"/>
+<line x1="552" y1="345" x2="897" y2="345" stroke="#67758b"/>
+<line x1="552" y1="259.1" x2="897" y2="259.1" stroke="#25334a" stroke-width="2" stroke-dasharray="6,4"/>
+<polyline points="552.0,215.0 672.6,252.2 776.4,252.1 897.0,259.1" fill="none" stroke="#ad4e00" stroke-width="2"/>
+<line x1="552.0" y1="110.2" x2="552.0" y2="319.8" stroke="#ad4e00" stroke-width="2"/>
+<line x1="547.0" y1="110.2" x2="557.0" y2="110.2" stroke="#ad4e00" stroke-width="2"/>
+<line x1="547.0" y1="319.8" x2="557.0" y2="319.8" stroke="#ad4e00" stroke-width="2"/>
+<circle cx="552.0" cy="215.0" r="4" fill="#ad4e00"/>
+<text x="552.0" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">1,000</text>
+<line x1="672.6" y1="206.3" x2="672.6" y2="298.0" stroke="#ad4e00" stroke-width="2"/>
+<line x1="667.6" y1="206.3" x2="677.6" y2="206.3" stroke="#ad4e00" stroke-width="2"/>
+<line x1="667.6" y1="298.0" x2="677.6" y2="298.0" stroke="#ad4e00" stroke-width="2"/>
+<circle cx="672.6" cy="252.2" r="4" fill="#ad4e00"/>
+<text x="672.6" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">5,000</text>
+<line x1="776.4" y1="229.1" x2="776.4" y2="275.2" stroke="#ad4e00" stroke-width="2"/>
+<line x1="771.4" y1="229.1" x2="781.4" y2="229.1" stroke="#ad4e00" stroke-width="2"/>
+<line x1="771.4" y1="275.2" x2="781.4" y2="275.2" stroke="#ad4e00" stroke-width="2"/>
+<circle cx="776.4" cy="252.1" r="4" fill="#ad4e00"/>
+<text x="776.4" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">20,000</text>
+<line x1="897.0" y1="248.8" x2="897.0" y2="269.4" stroke="#ad4e00" stroke-width="2"/>
+<line x1="892.0" y1="248.8" x2="902.0" y2="248.8" stroke="#ad4e00" stroke-width="2"/>
+<line x1="892.0" y1="269.4" x2="902.0" y2="269.4" stroke="#ad4e00" stroke-width="2"/>
+<circle cx="897.0" cy="259.1" r="4" fill="#ad4e00"/>
+<text x="897.0" y="363" text-anchor="middle" font-family="Arial" font-size="11" fill="#516178">100,000</text>
+<text x="724.5" y="388" text-anchor="middle" font-family="Arial" font-size="12" fill="#34435a">Simulated outcomes (log scale)</text>
+<text x="480" y="425" text-anchor="middle" font-family="Arial" font-size="12" fill="#516178">One seeded run; intervals reflect sampling error under the assumed model, not market-price uncertainty.</text>
+</svg>
