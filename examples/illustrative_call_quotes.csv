@@ -1,0 +1,6 @@
+option_type,stock_price,strike,time_years,rate,quoted_price
+call,100,80,0.5,0.04,22.76
+call,100,90,0.5,0.04,13.91
+call,100,100,0.5,0.04,6.63
+call,100,110,0.5,0.04,3.53
+call,100,120,0.5,0.04,2.70
